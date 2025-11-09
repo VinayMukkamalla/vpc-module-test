@@ -1,5 +1,6 @@
 module "vpc" {
-  source = "../terraform-aws-vpc"
+  #source = "../terraform-aws-vpc"  # after changing source you have to terraform init then it will download modules again and store in local
+  source = "git::https://github.com/VinayMukkamalla/terraform-aws-vpc.git" #after .git?ref=main or ?ref=dev etc you can define branch
 #   vpc_cidr = "10.0.0.0/16"
 #   project_name = "roboshop"
 #   environment = "dev"
